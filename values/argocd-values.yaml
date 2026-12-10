@@ -6,3 +6,9 @@ dex:
 
 notifications:
   enabled: false
+
+server:
+  service:
+    type: LoadBalancer
+    annotations:
+      lbipam.cilium.io/ips: "192.168.31.51"
