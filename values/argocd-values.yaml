@@ -1,0 +1,8 @@
+global:
+  domain: argocd.ramzez.lan
+
+dex:
+  enabled: false
+
+notifications:
+  enabled: false
